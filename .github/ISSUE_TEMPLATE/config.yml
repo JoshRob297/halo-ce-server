@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Quick start
+    url: https://github.com/JoshRob297/halo-ce-server#quick-start-docker
+    about: Docker, systemd and bare-metal install paths
+  - name: Documentation
+    url: https://github.com/JoshRob297/halo-ce-server/tree/main/docs
+    about: Configuration, dashboard and server administration
+  - name: Private security report
+    url: https://github.com/JoshRob297/halo-ce-server/security/advisories/new
+    about: Report vulnerabilities privately, never in a public issue
